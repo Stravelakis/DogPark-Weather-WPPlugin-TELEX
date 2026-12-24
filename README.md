@@ -90,3 +90,5 @@ GPLv2 or later — see [LICENSE](LICENSE).
 ## 🙏 Credits
 
 Built by [Skilitsa.com](https://skilitsa.com) using WordPress Telex, with development support from Claude and the Nous Research Hermes Agent.
+
+Made by [Lambros Stravelakis](https://stravelakis.com/). Tool page: [Dog Park Weather](https://stravelakis.com/project/dog-park-weather/).
